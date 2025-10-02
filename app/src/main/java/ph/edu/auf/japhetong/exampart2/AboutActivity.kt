@@ -8,11 +8,14 @@ import androidx.appcompat.app.AppCompatActivity
 class AboutActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        TODO("NOT IMPLEMENTED EXEMPTION")
-        setContentView(TextView(this).apply {
+
+        val textView = TextView(this).apply {
             text = "This is the About screen (Explicit Intent Example)"
             textSize = 18f
             gravity = Gravity.CENTER
-        })
+            setPadding(20, 20, 20, 20)
+        }
+
+        setContentView(textView)
     }
 }
